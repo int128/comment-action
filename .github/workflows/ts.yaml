@@ -124,4 +124,4 @@ jobs:
       - run: corepack enable
       - run: pnpm i
       - run: pnpm run check
-      - uses: int128/update-generated-files-action@1486b210d2f982ac40d27ef55660863b006722b0 # v2.115.0
+      - uses: int128/update-generated-files-action@dce1c7d4f8cee0e9596df03abc9578d21724c071 # v2.121.0
